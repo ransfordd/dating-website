@@ -1,0 +1,5 @@
+# Prevent direct access to config files
+Order Deny,Allow
+Deny from all
+
+

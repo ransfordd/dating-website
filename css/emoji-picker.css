@@ -1,0 +1,125 @@
+/* Emoji Picker Styles */
+
+.emoji-picker-container {
+    position: absolute;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+.emoji-picker-container.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.emoji-picker {
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    max-height: 300px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--light-blue);
+}
+
+.emoji-picker-header {
+    padding: 0.75rem 1rem;
+    border-bottom: 2px solid var(--light-blue);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.emoji-picker-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.emoji-picker-close:hover {
+    background: var(--light-blue);
+    color: var(--text-dark);
+}
+
+.emoji-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 0.25rem;
+    padding: 0.75rem;
+    overflow-y: auto;
+    max-height: 250px;
+}
+
+.emoji-item {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.emoji-item:hover {
+    background: var(--light-blue);
+}
+
+/* Message read receipts */
+.message-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+}
+
+.message-sent {
+    color: var(--text-light);
+    font-size: 0.75rem;
+}
+
+.message-read {
+    color: #4a9eff;
+    font-size: 0.75rem;
+}
+
+.message-media {
+    max-width: 300px;
+    max-height: 300px;
+    border-radius: 12px;
+    margin-top: 0.5rem;
+}
+
+/* Dark mode */
+[data-theme="dark"] .emoji-picker {
+    background: #16213e;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .emoji-picker {
+        width: calc(100vw - 40px);
+        max-width: 300px;
+    }
+}
+

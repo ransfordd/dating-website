@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy - Ocean Love Dating Website">
+    <title>Privacy Policy - Ocean Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><h1>🌊 Ocean Love</h1></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse</a></li>
+                    <li data-auth="private" style="display: none;"><a href="messages.html">Messages</a></li>
+                    <li data-auth="private" style="display: none;"><a href="dashboard.html">Dashboard</a></li>
+                    <li data-auth="public"><a href="about.html">About</a></li>
+                    <li data-auth="public"><a href="help.html">Help</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Privacy Section -->
+    <section class="privacy-section" style="margin-top: 80px; padding: 3rem 0;">
+        <div class="container">
+            <h1>Privacy Policy</h1>
+            <p class="section-subtitle">Last updated: January 2024</p>
+
+            <div class="privacy-content">
+                <div class="privacy-section-item">
+                    <h2>1. Information We Collect</h2>
+                    <p>We collect information you provide directly to us, including your name, email address, profile information, photos, and messages.</p>
+                </div>
+
+                <div class="privacy-section-item">
+                    <h2>2. How We Use Your Information</h2>
+                    <p>We use the information we collect to provide, maintain, and improve our services, process transactions, and communicate with you.</p>
+                </div>
+
+                <div class="privacy-section-item">
+                    <h2>3. Information Sharing</h2>
+                    <p>We do not sell your personal information. We may share your information with other users as part of the matching service, or as required by law.</p>
+                </div>
+
+                <div class="privacy-section-item">
+                    <h2>4. Data Security</h2>
+                    <p>We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+                </div>
+
+                <div class="privacy-section-item">
+                    <h2>5. Your Rights</h2>
+                    <p>You have the right to access, update, or delete your personal information at any time through your account settings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌊 Ocean Love</h3>
+                    <p>Connecting hearts across the ocean</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="help.html#safety">Safety Tips</a></li>
+                        <li><a href="help.html#contact">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ocean Love. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/main.js"></script>
+    <style>
+        .privacy-section { max-width: 900px; margin: 0 auto; }
+        .privacy-content { margin-top: 2rem; }
+        .privacy-section-item { background: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: var(--shadow); }
+        .privacy-section-item h2 { color: var(--primary-color); margin-bottom: 1rem; }
+        .privacy-section-item p { color: var(--text-light); line-height: 1.8; }
+    </style>
+</body>
+</html>
+

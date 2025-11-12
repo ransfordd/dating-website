@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Ocean Love dashboard - view matches, messages, and activity">
+    <meta name="keywords" content="dashboard, matches, activity, dating dashboard">
+    <title>Dashboard - Ocean Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><h1>🌊 Ocean Love</h1></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse</a></li>
+                    <li data-auth="private"><a href="messages.html">Messages</a></li>
+                    <li data-auth="private"><a href="dashboard.html" class="active">Dashboard</a></li>
+                    <li data-auth="public" style="display: none;"><a href="about.html">About</a></li>
+                    <li data-auth="public" style="display: none;"><a href="help.html">Help</a></li>
+                    <li><a href="login.html" class="btn-login">Logout</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section" style="margin-top: 80px; padding: 3rem 0;">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Your Dashboard</h1>
+                <p>Welcome back! Here's your activity overview and quick access to everything you need.</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Profile Summary -->
+                <div class="dashboard-card">
+                    <h3>Your Profile</h3>
+                    <div class="dashboard-profile">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Your Profile" class="dashboard-avatar">
+                        <div>
+                            <h4>John Doe</h4>
+                            <p>30 years old • San Francisco, CA</p>
+                            <div class="profile-completion">
+                                <span>Profile: 85% complete</span>
+                                <div class="completion-bar">
+                                    <div class="completion-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <a href="profile.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block;">View/Edit Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="dashboard-card">
+                    <h3>Your Stats</h3>
+                    <div class="dashboard-stats">
+                        <div class="stat-box">
+                            <div class="stat-number">24</div>
+                            <div class="stat-label">Matches</div>
+                            <small class="stat-change">+3 this week</small>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">12</div>
+                            <div class="stat-label">Messages</div>
+                            <small class="stat-change">2 unread</small>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Likes</div>
+                            <small class="stat-change">+2 today</small>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">156</div>
+                            <div class="stat-label">Views</div>
+                            <small class="stat-change">This month</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="dashboard-card">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">❤️</div>
+                            <div class="activity-content">
+                                <p><strong>You liked Emma's profile</strong></p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">💬</div>
+                            <div class="activity-content">
+                                <p><strong>New message from Sarah</strong></p>
+                                <span class="activity-time">5 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">👤</div>
+                            <div class="activity-content">
+                                <p><strong>Michael viewed your profile</strong></p>
+                                <span class="activity-time">1 day ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">⭐</div>
+                            <div class="activity-content">
+                                <p><strong>You received a super like!</strong></p>
+                                <span class="activity-time">2 days ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">💌</div>
+                            <div class="activity-content">
+                                <p><strong>New match: Olivia</strong></p>
+                                <span class="activity-time">3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- New Matches -->
+                <div class="dashboard-card">
+                    <h3>New Matches</h3>
+                    <div class="new-matches">
+                        <div class="match-item">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop" alt="Match" class="match-avatar">
+                            <div class="match-info">
+                                <strong>Emma</strong>
+                                <p>New match</p>
+                            </div>
+                        </div>
+                        <div class="match-item">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop" alt="Match" class="match-avatar">
+                            <div class="match-info">
+                                <strong>Sarah</strong>
+                                <p>New match</p>
+                            </div>
+                        </div>
+                        <a href="browse.html" class="view-all-matches">View all matches →</a>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-card">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <a href="browse.html" class="action-btn">
+                            <span class="action-icon">🔍</span>
+                            <span>Browse Matches</span>
+                        </a>
+                        <a href="messages.html" class="action-btn">
+                            <span class="action-icon">💬</span>
+                            <span>Messages</span>
+                        </a>
+                        <a href="profile.html" class="action-btn">
+                            <span class="action-icon">✏️</span>
+                            <span>Edit Profile</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <span class="action-icon">⚙️</span>
+                            <span>Settings</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <span class="action-icon">💎</span>
+                            <span>Go Premium</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <span class="action-icon">📊</span>
+                            <span>View Insights</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tips & Suggestions -->
+                <div class="dashboard-card">
+                    <h3>Tips for Better Matches</h3>
+                    <div class="tips-list">
+                        <div class="tip-item">
+                            <span class="tip-icon">💡</span>
+                            <p>Add more photos to increase profile views by 40%</p>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-icon">💡</span>
+                            <p>Complete your profile to get better matches</p>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-icon">💡</span>
+                            <p>Be active daily to appear in more searches</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌊 Ocean Love</h3>
+                    <p>Connecting hearts across the ocean</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety Tips</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ocean Love. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/notifications.css">
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/notifications.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

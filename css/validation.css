@@ -1,0 +1,80 @@
+/* Form Validation Styles */
+
+.form-group input.error,
+.form-group select.error,
+.form-group textarea.error {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.field-error {
+    color: #ef4444;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.field-error::before {
+    content: "⚠";
+    font-size: 1rem;
+}
+
+.field-success {
+    color: #10b981;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.field-success::before {
+    content: "✓";
+    font-size: 1rem;
+}
+
+/* Password Strength Indicator */
+.password-strength {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+.password-strength.weak {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.password-strength.fair {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.password-strength.good {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.password-strength.strong {
+    background: #d1fae5;
+    color: #059669;
+}
+
+/* Real-time validation feedback */
+.form-group input:valid:not(:placeholder-shown),
+.form-group select:valid:not(:placeholder-shown),
+.form-group textarea:valid:not(:placeholder-shown) {
+    border-color: #10b981;
+}
+
+.form-group input:invalid:not(:placeholder-shown):not(:focus),
+.form-group select:invalid:not(:placeholder-shown):not(:focus),
+.form-group textarea:invalid:not(:placeholder-shown):not(:focus) {
+    border-color: #ef4444;
+}
+

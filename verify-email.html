@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Email - Ocean Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><h1>🌊 Ocean Love</h1></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse</a></li>
+                    <li data-auth="private" style="display: none;"><a href="messages.html">Messages</a></li>
+                    <li data-auth="private" style="display: none;"><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Verify Email Section -->
+    <section class="auth-section" style="margin-top: 80px; padding: 5rem 0; min-height: calc(100vh - 80px);">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-card">
+                    <h2>Verify Your Email</h2>
+                    <p class="auth-subtitle">We've sent a verification link to your email address. Please check your inbox and click the link to verify your account.</p>
+                    <div style="text-align: center; margin: 2rem 0;">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">📧</div>
+                        <p style="color: var(--text-light);">Didn't receive the email? Check your spam folder or</p>
+                        <button class="btn btn-secondary" onclick="resendVerification()" style="margin-top: 1rem;">Resend Verification Email</button>
+                    </div>
+                    <p class="form-footer" style="text-align: center; margin-top: 1.5rem;">
+                        <a href="login.html">Back to Login</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌊 Ocean Love</h3>
+                    <p>Connecting hearts across the ocean</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="safety.html">Safety Tips</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ocean Love. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Check if verification token is in URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const token = urlParams.get('token');
+        
+        if (token) {
+            // Auto-verify if token is present
+            API.auth.verifyEmail(token).then(result => {
+                if (result.success) {
+                    Toast.success('Email verified successfully!');
+                    setTimeout(() => {
+                        window.location.href = 'dashboard.html';
+                    }, 2000);
+                } else {
+                    Toast.error(result.error || 'Verification failed');
+                }
+            });
+        }
+
+        async function resendVerification() {
+            const user = StateManager.session.getUser();
+            if (user && user.email) {
+                Toast.info('Sending verification email...');
+                // In production, call API to resend
+                setTimeout(() => {
+                    Toast.success('Verification email sent!');
+                }, 1000);
+            } else {
+                Toast.warning('Please login first');
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+

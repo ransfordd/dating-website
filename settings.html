@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Ocean Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><h1>🌊 Ocean Love</h1></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse</a></li>
+                    <li data-auth="private"><a href="messages.html">Messages</a></li>
+                    <li data-auth="private"><a href="dashboard.html">Dashboard</a></li>
+                    <li data-auth="public" style="display: none;"><a href="about.html">About</a></li>
+                    <li data-auth="public" style="display: none;"><a href="help.html">Help</a></li>
+                    <li><a href="login.html" class="btn-login">Logout</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Section -->
+    <section class="settings-section" style="margin-top: 80px; padding: 3rem 0;">
+        <div class="container">
+            <h1>Settings</h1>
+            <div class="settings-grid">
+                <div class="settings-card">
+                    <h2>Account</h2>
+                    <div class="settings-item">
+                        <label>Email</label>
+                        <input type="email" value="user@example.com" class="settings-input">
+                    </div>
+                    <div class="settings-item">
+                        <label>Change Password</label>
+                        <a href="reset-password.html" class="btn btn-secondary">Change Password</a>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <h2>Privacy</h2>
+                    <div class="settings-item">
+                        <label>
+                            <input type="checkbox" checked> Show my profile to others
+                        </label>
+                    </div>
+                    <div class="settings-item">
+                        <label>
+                            <input type="checkbox" checked> Allow messages from everyone
+                        </label>
+                    </div>
+                    <div class="settings-item">
+                        <label>
+                            <input type="checkbox"> Hide my online status
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <h2>Notifications</h2>
+                    <div class="settings-item">
+                        <label>
+                            <input type="checkbox" checked> Email notifications
+                        </label>
+                    </div>
+                    <div class="settings-item">
+                        <label>
+                            <input type="checkbox" checked> New matches
+                        </label>
+                    </div>
+                    <div class="settings-item">
+                        <label>
+                            <input type="checkbox" checked> Messages
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <h2>Appearance</h2>
+                    <div class="settings-item">
+                        <label>Theme</label>
+                        <select id="themeSelect" class="settings-input">
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌊 Ocean Love</h3>
+                    <p>Connecting hearts across the ocean</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="help.html#safety">Safety Tips</a></li>
+                        <li><a href="help.html#contact">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ocean Love. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/dark-mode.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('themeSelect').value = StateManager.preferences.getTheme();
+        document.getElementById('themeSelect').addEventListener('change', (e) => {
+            DarkMode.setTheme(e.target.value);
+        });
+    </script>
+    <style>
+        .settings-section { max-width: 1000px; margin: 0 auto; }
+        .settings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .settings-card { background: var(--white); padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); }
+        .settings-card h2 { color: var(--primary-color); margin-bottom: 1.5rem; }
+        .settings-item { margin-bottom: 1.5rem; }
+        .settings-item label { display: block; margin-bottom: 0.5rem; color: var(--text-dark); font-weight: 500; }
+        .settings-input { width: 100%; padding: 0.75rem; border: 2px solid var(--light-blue); border-radius: 8px; }
+    </style>
+</body>
+</html>
+

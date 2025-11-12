@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terms and Conditions - Ocean Love Dating Website">
+    <title>Terms & Conditions - Ocean Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><h1>🌊 Ocean Love</h1></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse</a></li>
+                    <li data-auth="private" style="display: none;"><a href="messages.html">Messages</a></li>
+                    <li data-auth="private" style="display: none;"><a href="dashboard.html">Dashboard</a></li>
+                    <li data-auth="public"><a href="about.html">About</a></li>
+                    <li data-auth="public"><a href="help.html">Help</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Terms Section -->
+    <section class="terms-section" style="margin-top: 80px; padding: 3rem 0;">
+        <div class="container">
+            <h1>Terms & Conditions</h1>
+            <p class="section-subtitle">Last updated: January 2024</p>
+
+            <div class="terms-content">
+                <div class="terms-section-item">
+                    <h2>1. Acceptance of Terms</h2>
+                    <p>By accessing and using Ocean Love, you accept and agree to be bound by the terms and provision of this agreement.</p>
+                </div>
+
+                <div class="terms-section-item">
+                    <h2>2. User Accounts</h2>
+                    <p>You are responsible for maintaining the confidentiality of your account and password. You agree to accept responsibility for all activities that occur under your account.</p>
+                </div>
+
+                <div class="terms-section-item">
+                    <h2>3. User Conduct</h2>
+                    <p>You agree not to use the service to post, transmit, or share any content that is illegal, harmful, threatening, abusive, or otherwise objectionable.</p>
+                </div>
+
+                <div class="terms-section-item">
+                    <h2>4. Privacy</h2>
+                    <p>Your use of Ocean Love is also governed by our Privacy Policy. Please review our Privacy Policy to understand our practices.</p>
+                </div>
+
+                <div class="terms-section-item">
+                    <h2>5. Termination</h2>
+                    <p>We reserve the right to terminate or suspend your account and access to the service immediately, without prior notice, for conduct that we believe violates these Terms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌊 Ocean Love</h3>
+                    <p>Connecting hearts across the ocean</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="help.html#safety">Safety Tips</a></li>
+                        <li><a href="help.html#contact">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ocean Love. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/main.js"></script>
+    <style>
+        .terms-section { max-width: 900px; margin: 0 auto; }
+        .terms-content { margin-top: 2rem; }
+        .terms-section-item { background: var(--white); padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: var(--shadow); }
+        .terms-section-item h2 { color: var(--primary-color); margin-bottom: 1rem; }
+        .terms-section-item p { color: var(--text-light); line-height: 1.8; }
+    </style>
+</body>
+</html>
+

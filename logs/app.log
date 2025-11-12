@@ -1,0 +1,4 @@
+[2025-11-10 17:55:12] [info] Test info message | Context: {"test":true}
+[2025-11-10 17:55:12] [warning] Test warning message | Context: {"test":true}
+[2025-11-10 17:55:12] [error] Test error message | Context: {"test":true}
+[2025-11-10 17:55:12] [error] Exception: Test exception | Context: {"test":true,"trace":"#0 {main}","file":"C:\\xampp\\htdocs\\ocean-love\\api\\test-logger.php","line":16}

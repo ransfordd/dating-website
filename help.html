@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Help Center - Ocean Love Dating Website">
+    <title>Help Center - Ocean Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><h1>🌊 Ocean Love</h1></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse</a></li>
+                    <li data-auth="private" style="display: none;"><a href="messages.html">Messages</a></li>
+                    <li data-auth="private" style="display: none;"><a href="dashboard.html">Dashboard</a></li>
+                    <li data-auth="public"><a href="about.html">About</a></li>
+                    <li data-auth="public"><a href="help.html" class="active">Help</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Help Section -->
+    <section class="help-section" style="margin-top: 80px; padding: 3rem 0;">
+        <div class="container">
+            <h1>Help Center</h1>
+            <p class="section-subtitle">Find answers to common questions</p>
+
+            <div class="help-categories">
+                <div class="help-category">
+                    <h2>Getting Started</h2>
+                    <div class="faq-item">
+                        <h3>How do I create an account?</h3>
+                        <p>Click on "Sign Up" in the navigation bar, fill in your information, and verify your email address.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How do I complete my profile?</h3>
+                        <p>Go to your Dashboard and click "Edit Profile" to add photos, interests, and personal information.</p>
+                    </div>
+                </div>
+
+                <div class="help-category" id="safety">
+                    <h2>Safety Tips</h2>
+                    <div class="faq-item">
+                        <h3>How do I stay safe while dating online?</h3>
+                        <p>Always meet in public places, tell a friend about your plans, and trust your instincts. Never share personal financial information.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How do I report inappropriate behavior?</h3>
+                        <p>Click on the user's profile, select "Report User", and provide details about the issue. Our team will review it promptly.</p>
+                    </div>
+                </div>
+
+                <div class="help-category">
+                    <h2>Account & Settings</h2>
+                    <div class="faq-item">
+                        <h3>How do I change my password?</h3>
+                        <p>Go to Settings, select "Security", and click "Change Password". You'll need to enter your current password.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How do I delete my account?</h3>
+                        <p>Go to Settings, select "Account", and click "Delete Account". This action cannot be undone.</p>
+                    </div>
+                </div>
+
+                <div class="help-category" id="contact">
+                    <h2>Contact Us</h2>
+                    <div class="faq-item">
+                        <h3>Email Support</h3>
+                        <p>Email us at <a href="mailto:support@oceanlove.com">support@oceanlove.com</a></p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Response Time</h3>
+                        <p>We typically respond within 24-48 hours during business days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌊 Ocean Love</h3>
+                    <p>Connecting hearts across the ocean</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="help.html#safety">Safety Tips</a></li>
+                        <li><a href="help.html#contact">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ocean Love. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/main.js"></script>
+    <style>
+        .help-section { max-width: 900px; margin: 0 auto; }
+        .help-categories { margin-top: 2rem; }
+        .help-category { margin-bottom: 3rem; }
+        .help-category h2 { color: var(--primary-color); margin-bottom: 1.5rem; }
+        .faq-item { background: var(--white); padding: 1.5rem; border-radius: 10px; margin-bottom: 1rem; box-shadow: var(--shadow); }
+        .faq-item h3 { color: var(--text-dark); margin-bottom: 0.5rem; }
+        .faq-item p { color: var(--text-light); line-height: 1.8; }
+    </style>
+</body>
+</html>
+
